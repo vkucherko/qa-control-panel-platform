@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+  <style>
+    :root{ --e:cubic-bezier(.23,1,.32,1); }
+    .win{ opacity:0; animation:fade .6s var(--e) .05s forwards; }
+    @keyframes fade{ to{opacity:1} }
+    .gfill{ transform-box:fill-box; transform-origin:left center; transform:scaleX(0); animation:grow 4s var(--e) 0.8s forwards; }
+    @keyframes grow{ to{ transform:scaleX(1) } }
+    .gdot{ opacity:0; transform-box:fill-box; transform-origin:center; animation:pop .45s var(--e) forwards; }
+    @keyframes pop{ from{opacity:0; transform:scale(.3)} to{opacity:1; transform:scale(1)} }
+    .work{ transform-box:view-box; transform:translateX(0); animation:ride 4s var(--e) 0.8s forwards; }
+    @keyframes ride{ to{ transform:translateX(630px) } }
+    .workfade{ animation:wfade .5s var(--e) 4.80s forwards; }
+    @keyframes wfade{ to{ opacity:0 } }
+    .ring{ transform-box:fill-box; transform-origin:center; animation:ping 1.6s var(--e) infinite; }
+    @keyframes ping{ 0%{transform:scale(1);opacity:.6} 100%{transform:scale(2.2);opacity:0} }
+    .lg{ clip-path:inset(0 100% 0 0); animation:type .38s linear forwards; }
+    @keyframes type{ to{ clip-path:inset(0 0 0 0) } }
+    .verdict{ opacity:0; animation:fade .5s var(--e) 5.0s forwards; }
+    .live{ animation:blink 1.6s ease-in-out infinite } @keyframes blink{ 50%{opacity:.35} }
+    @media (prefers-reduced-motion:reduce){
+      .win,.lg,.verdict,.gdot{opacity:1;animation:none;clip-path:none;transform:none}
+      .gfill{transform:scaleX(1);animation:none}
+      .work,.ring{opacity:0;animation:none}
+    }
+  </style>
+  <defs>
+    <filter id="soft" x="-8%" y="-8%" width="116%" height="122%"><feDropShadow dx="0" dy="10" stdDeviation="22" flood-color="#000018" flood-opacity="0.55"/></filter>
+    <filter id="goo" x="-2%" y="-60%" width="104%" height="220%"><feGaussianBlur in="SourceGraphic" stdDeviation="4" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 16 -7"/></filter>
+  </defs>
+
+  <rect x="8" y="8" width="884" height="356" rx="16" fill="#141a2e" stroke="#242c4a" filter="url(#soft)"/>
+  <g class="win">
+    <path d="M8 24 A16 16 0 0 1 24 8 L876 8 A16 16 0 0 1 892 24 L892 52 L8 52 Z" fill="#0f152a"/>
+    <line x1="8" y1="52" x2="892" y2="52" stroke="#242c4a"/>
+    <circle cx="30" cy="30" r="6" fill="#f87171"/><circle cx="50" cy="30" r="6" fill="#fbbf24"/><circle cx="70" cy="30" r="6" fill="#34d399"/>
+    <text x="98" y="34" font-size="13.5" font-weight="800" font-family="Nunito,system-ui,sans-serif" fill="#82c7de">QA</text>
+    <text x="122" y="34" font-size="13" font-family="ui-monospace,'SF Mono',Menlo,monospace" fill="#7079ad">control-panel · run #482 · story → verified suite</text>
+    <circle class="live" cx="862" cy="30" r="5" fill="#34d399"/>
+
+    <!-- metaball stepper track (goo-filtered) -->
+    <g filter="url(#goo)">
+      <rect x="150" y="104" width="630" height="8" rx="4" fill="#2a3358"/><circle cx="150" cy="108" r="15" fill="#2a3358"/><circle cx="276" cy="108" r="15" fill="#2a3358"/><circle cx="402" cy="108" r="15" fill="#2a3358"/><circle cx="528" cy="108" r="15" fill="#2a3358"/><circle cx="654" cy="108" r="15" fill="#2a3358"/><circle cx="780" cy="108" r="15" fill="#2a3358"/>
+      <rect class="gfill" x="150" y="104" width="630" height="8" rx="4" fill="#34d399"/><circle class="gdot" style="animation-delay:0.80s" cx="150" cy="108" r="15" fill="#34d399"/><circle class="gdot" style="animation-delay:1.60s" cx="276" cy="108" r="15" fill="#34d399"/><circle class="gdot" style="animation-delay:2.40s" cx="402" cy="108" r="15" fill="#34d399"/><circle class="gdot" style="animation-delay:3.20s" cx="528" cy="108" r="15" fill="#34d399"/><circle class="gdot" style="animation-delay:4.00s" cx="654" cy="108" r="15" fill="#34d399"/><circle class="gdot" style="animation-delay:4.80s" cx="780" cy="108" r="15" fill="#34d399"/>
+    </g>
+    <!-- working pulse rides the leading edge (crisp, outside goo) -->
+    <g class="work workfade">
+      <circle class="ring" cx="150" cy="108" r="15" fill="none" stroke="#82c7de" stroke-width="2"/>
+      <circle cx="150" cy="108" r="8" fill="#82c7de"/>
+    </g>
+    <!-- crisp phase names -->
+    <text x="150" y="144" text-anchor="middle" font-size="12.5" fill="#aab6dc" font-family="ui-monospace,'SF Mono',Menlo,monospace">Readiness</text><text x="276" y="144" text-anchor="middle" font-size="12.5" fill="#aab6dc" font-family="ui-monospace,'SF Mono',Menlo,monospace">Recon</text><text x="402" y="144" text-anchor="middle" font-size="12.5" fill="#aab6dc" font-family="ui-monospace,'SF Mono',Menlo,monospace">Design</text><text x="528" y="144" text-anchor="middle" font-size="12.5" fill="#aab6dc" font-family="ui-monospace,'SF Mono',Menlo,monospace">Implement</text><text x="654" y="144" text-anchor="middle" font-size="12.5" fill="#aab6dc" font-family="ui-monospace,'SF Mono',Menlo,monospace">QA</text><text x="780" y="144" text-anchor="middle" font-size="12.5" fill="#aab6dc" font-family="ui-monospace,'SF Mono',Menlo,monospace">Finalize</text>
+
+    <!-- streaming agent log -->
+    <text class="lg" style="animation-delay:2.30s" x="150" y="178" font-family="ui-monospace,'SF Mono',Menlo,monospace" font-size="13.5"><tspan fill="#34d399">▸ </tspan><tspan fill="#82c7de">qa-orchestrator</tspan><tspan fill="#7079ad">  dispatch · 6 phases · 18 agents</tspan></text><text class="lg" style="animation-delay:2.74s" x="150" y="200" font-family="ui-monospace,'SF Mono',Menlo,monospace" font-size="13.5"><tspan fill="#34d399">▸ </tspan><tspan fill="#82c7de">ui-explorer</tspan><tspan fill="#7079ad">  live app mapped · 14 controls</tspan></text><text class="lg" style="animation-delay:3.18s" x="150" y="222" font-family="ui-monospace,'SF Mono',Menlo,monospace" font-size="13.5"><tspan fill="#34d399">▸ </tspan><tspan fill="#82c7de">scenario-designer</tspan><tspan fill="#7079ad">  9 scenarios · every AC traced</tspan></text><text class="lg" style="animation-delay:3.62s" x="150" y="244" font-family="ui-monospace,'SF Mono',Menlo,monospace" font-size="13.5"><tspan fill="#34d399">▸ </tspan><tspan fill="#82c7de">playwright-implementer</tspan><tspan fill="#7079ad">  selectors verified on the running page</tspan></text><text class="lg" style="animation-delay:4.06s" x="150" y="266" font-family="ui-monospace,'SF Mono',Menlo,monospace" font-size="13.5"><tspan fill="#34d399">▸ </tspan><tspan fill="#82c7de">test-executor</tspan><tspan fill="#7079ad">  22 passed · 1 quarantined</tspan></text><text class="lg" style="animation-delay:4.50s" x="150" y="288" font-family="ui-monospace,'SF Mono',Menlo,monospace" font-size="13.5"><tspan fill="#34d399">▸ </tspan><tspan fill="#82c7de">failure-debugger</tspan><tspan fill="#7079ad">  1 locator re-derived · 0 app bugs</tspan></text>
+
+    <!-- trust verdict -->
+    <g class="verdict">
+      <line x1="150" y1="316" x2="780" y2="316" stroke="#242c4a"/>
+      <path d="M162 330 l 5 5 l 10 -11" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="186" y="336" font-size="14" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,monospace" fill="#34d399">trust report</text>
+      <text x="304" y="336" font-size="14" font-family="ui-monospace,'SF Mono',Menlo,monospace" fill="#e8edf8">94/100 · grounded · 0 app bugs</text>
+      <text x="620" y="336" font-size="12.5" font-family="ui-monospace,'SF Mono',Menlo,monospace" fill="#7079ad">traceability · coverage · CI</text>
+    </g>
+  </g>
+</svg>
