@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 389 42" width="389" height="42"><svg x="0" y="6" width="30" height="30" viewBox="0 0 512.000000 512.000000">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 343 32" width="343" height="32"><svg x="8" y="2" width="28" height="28" viewBox="0 0 512.000000 512.000000">
 
 <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"
 fill="#248d95" stroke="none">
@@ -19,4 +19,4 @@ l352 -353 -352 -352 c-194 -194 -357 -366 -362 -381 -14 -37 -14 -103 0 -130
 -23 666 0 666 0 44 23 c61 30 92 85 87 150 -5 54 -27 91 -77 125 l-33 22 -687
 0 -687 0 -33 -22z"/>
 </g>
-</svg><text x="42" y="30" font-family="'Nunito','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="25" font-weight="800" fill="#e8edf8">Engineering highlights</text></svg>
+</svg><text x="46" y="22.5" font-family="'Nunito','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#e8edf8">Engineering highlights</text></svg>

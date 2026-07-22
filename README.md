@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kucherko/"><img src="docs/brand/badge-linkedin.svg" height="30" alt="LinkedIn: kucherko" /></a>
-  <a href="mailto:vkucherko7@gmail.com"><img src="docs/brand/badge-email.svg" height="30" alt="Email: vkucherko7" /></a>
+  <a href="https://www.linkedin.com/in/kucherko/"><img src="docs/brand/badge-linkedin.svg" height="26" alt="LinkedIn: kucherko" /></a>
+  <a href="mailto:vkucherko7@gmail.com"><img src="docs/brand/badge-email.svg" height="26" alt="Email: vkucherko7" /></a>
 </p>
 
 <br />
@@ -45,7 +45,7 @@ QA Control Panel is an agentic test-automation platform. It turns a requirement 
   <a href="#talk"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/navbtn-talk.dark.svg" /><img src="docs/brand/ui/navbtn-talk.svg" height="34" alt="Contact" /></picture></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/source.dark.svg" /><img src="docs/brand/title/source.svg" height="34" align="absmiddle" alt="A note on the source" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/source.dark.svg" /><img src="docs/brand/title/source.svg" height="32" align="absmiddle" alt="A note on the source" /></picture></p>
 
 This repository is a public showcase: architecture, design decisions, and engineering write-ups. The application source is private, and this write-up is sanitized so it carries no organization, client, or environment specifics.
 
@@ -53,7 +53,7 @@ An honest framing of the maturity: the platform produces a strong first draft th
 
 <a id="does"></a>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/does.dark.svg" /><img src="docs/brand/title/does.svg" height="34" align="absmiddle" alt="What it does" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/does.dark.svg" /><img src="docs/brand/title/does.svg" height="32" align="absmiddle" alt="What it does" /></picture></p>
 
 Start from a requirement, usually an Azure DevOps user story, optionally with uploaded knowledge documents or test data. The platform then:
 
@@ -68,7 +68,7 @@ It runs as a local Node.js server with a browser dashboard that streams every ag
 <a id="arch"></a>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/arch.dark.svg" /><img src="docs/brand/title/arch.svg" height="34" align="absmiddle" alt="Architecture" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/arch.dark.svg" /><img src="docs/brand/title/arch.svg" height="32" align="absmiddle" alt="Architecture" /></picture></summary>
 
 QA Control Panel is a workflow-first system: a deterministic six-phase pipeline with two tightly scoped agentic loops where live grounding is needed, authoring and healing. A central orchestrator coordinates single-purpose agents. Model calls go through one abstraction that can target either your editor's language models or a hosted models API, with guardrails around every call.
 
@@ -150,7 +150,7 @@ The pillars:
 <a id="flow"></a>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/flow.dark.svg" /><img src="docs/brand/title/flow.svg" height="34" align="absmiddle" alt="How it works" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/flow.dark.svg" /><img src="docs/brand/title/flow.svg" height="32" align="absmiddle" alt="How it works" /></picture></summary>
 
 The pipeline runs six phases in order.
 
@@ -161,7 +161,7 @@ The pipeline runs six phases in order.
 5. Quality Assurance. The suite runs under a stability profile, failures are classified and self-healed where safe, and the final suite keeps only the tests that pass.
 6. Finalize. The platform emits the suite documentation, the traceability matrix, the coverage and gap analysis, the trust report, and a runnable CI workflow, and can push test cases back to Azure DevOps.
 
-<details>
+<details open>
 <summary>The self-heal decision, in detail</summary>
 
 When a test fails at run time, the platform classifies the failure before doing anything, using distinct signal sets. It only rewrites generated code for clear code defects; it never heals away a genuine product bug or an outage.
@@ -209,7 +209,7 @@ Each agent's behavior is defined in a versioned prompt, and the pipeline draws o
 <a id="eng"></a>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/eng.dark.svg" /><img src="docs/brand/title/eng.svg" height="34" align="absmiddle" alt="Engineering highlights" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/eng.dark.svg" /><img src="docs/brand/title/eng.svg" height="32" align="absmiddle" alt="Engineering highlights" /></picture></summary>
 
 The parts a senior engineer notices past the screenshots:
 
@@ -228,7 +228,7 @@ The parts a senior engineer notices past the screenshots:
 <a id="stack"></a>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/stack.dark.svg" /><img src="docs/brand/title/stack.svg" height="34" align="absmiddle" alt="Tech stack" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/stack.dark.svg" /><img src="docs/brand/title/stack.svg" height="32" align="absmiddle" alt="Tech stack" /></picture></summary>
 
 <p align="center"><img src="docs/brand/techstack.png" height="46" alt="Node.js, JavaScript, TypeScript, Playwright, Azure, GitHub Actions" /></p>
 
@@ -261,7 +261,7 @@ The parts a senior engineer notices past the screenshots:
 <a id="road"></a>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/road.dark.svg" /><img src="docs/brand/title/road.svg" height="34" align="absmiddle" alt="Roadmap" /></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/road.dark.svg" /><img src="docs/brand/title/road.svg" height="32" align="absmiddle" alt="Roadmap" /></picture></summary>
 
 Planned and clearly not yet shipped:
 
@@ -278,7 +278,7 @@ Planned and clearly not yet shipped:
 
 <a id="talk"></a>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/talk.dark.svg" /><img src="docs/brand/title/talk.svg" height="34" align="absmiddle" alt="Let's talk" /></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/talk.dark.svg" /><img src="docs/brand/title/talk.svg" height="32" align="absmiddle" alt="Let's talk" /></picture></p>
 
 <p align="center">
   <img src="docs/brand/sig.svg" width="150" alt="SK monogram" />
