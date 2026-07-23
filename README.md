@@ -13,11 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kucherko/"><img src="docs/brand/badge-linkedin.svg" height="26" alt="LinkedIn: kucherko" /></a>
-  <a href="mailto:vkucherko7@gmail.com"><img src="docs/brand/badge-email.svg" height="26" alt="Email: vkucherko7" /></a>
+  <a href="https://www.linkedin.com/in/kucherko/"><img src="docs/brand/badge-linkedin.svg" height="22" alt="LinkedIn: kucherko" /></a>
+  <a href="mailto:vkucherko7@gmail.com"><img src="docs/brand/badge-email.svg" height="22" alt="Email: vkucherko7" /></a>
 </p>
-
-<br />
 
 QA Control Panel is an agentic test-automation platform. It turns a requirement into a working Playwright suite by orchestrating a team of single-purpose LLM agents across a fixed six-phase pipeline. Its defining idea is grounding: before it writes a single test, it drives a real browser and confirms every selector against the live application, so the suite is built on a verified DOM instead of a guessed one.
 
@@ -44,6 +42,8 @@ QA Control Panel is an agentic test-automation platform. It turns a requirement 
   <a href="#road"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/navbtn-road.dark.svg" /><img src="docs/brand/ui/navbtn-road.svg" height="34" alt="Roadmap" /></picture></a>
   <a href="#talk"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/navbtn-talk.dark.svg" /><img src="docs/brand/ui/navbtn-talk.svg" height="34" alt="Contact" /></picture></a>
 </p>
+
+<br />
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/source.dark.svg" /><img src="docs/brand/title/source.svg" height="32" align="absmiddle" alt="A note on the source" /></picture></p>
 
@@ -145,7 +145,7 @@ The pillars:
 
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="78%" alt="" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="95%" alt="" /></picture></p>
 
 <a id="flow"></a>
 
@@ -204,7 +204,7 @@ Each agent's behavior is defined in a versioned prompt, and the pipeline draws o
 
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="78%" alt="" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="95%" alt="" /></picture></p>
 
 <a id="eng"></a>
 
@@ -223,14 +223,18 @@ The parts a senior engineer notices past the screenshots:
 
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="78%" alt="" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="95%" alt="" /></picture></p>
 
 <a id="stack"></a>
 
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/title/stack.dark.svg" /><img src="docs/brand/title/stack.svg" height="32" align="absmiddle" alt="Tech stack" /></picture></summary>
 
-<p align="center"><img src="docs/brand/techstack.png" height="46" alt="Node.js, JavaScript, TypeScript, Playwright, Azure, GitHub Actions" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,javascript,typescript&perline=15" height="46" align="absmiddle" alt="Node.js, JavaScript, TypeScript" />
+  &nbsp;<img src="docs/brand/playwright.svg" height="46" align="absmiddle" alt="Playwright" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=azure,githubactions&perline=15" height="46" align="absmiddle" alt="Azure, GitHub Actions" />
+</p>
 
 | Layer | Tools |
 | --- | --- |
@@ -256,7 +260,7 @@ The parts a senior engineer notices past the screenshots:
 
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="78%" alt="" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="95%" alt="" /></picture></p>
 
 <a id="road"></a>
 
@@ -274,7 +278,7 @@ Planned and clearly not yet shipped:
 
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="78%" alt="" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/ui/rule.dark.svg" /><img src="docs/brand/ui/rule.svg" width="95%" alt="" /></picture></p>
 
 <a id="talk"></a>
 
@@ -292,5 +296,3 @@ Planned and clearly not yet shipped:
   <a href="https://www.linkedin.com/in/kucherko/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:vkucherko7@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
-<p align="center"><sub>Slav Kucherko · AI Quality Engineer</sub></p>
